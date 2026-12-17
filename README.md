@@ -4,7 +4,9 @@ Simulate inference latency under bursty traffic and compare worker counts agains
 
 **INFERENCE SYSTEMS** · Vanilla JavaScript · Local processing · No dependencies
 
-## Run
+**[Launch interactive demo ↗](https://jadon0509.github.io/Queue-Capacity-Lab/)**
+
+## Run offline
 
 Download [index.html](index.html) using GitHub's Download raw file button and open it in a modern browser. The sample runs immediately. Edit the input and click **Run analysis**. **Reset sample** restores the example.
 
